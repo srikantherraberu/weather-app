@@ -10,7 +10,7 @@ const App = () => {
   const [unit,setUnit]=useState('C');
   const [error,setError]=useState('');
 
-  const API_KEY='551d320fdc9f7c90aeced83027d808aa'
+  const API_KEY=import.meta.env.VITE_OPENWEATHER_API_KEY;
   
 
   //https://api.openweathermap.org/data/2.5/weather?lat=${s.lat}&lon=${s.lon}&appid={API_KEY}&units=metric
